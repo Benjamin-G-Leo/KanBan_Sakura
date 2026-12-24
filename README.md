@@ -196,7 +196,8 @@ not set. To test the Done timer, shorten it: `DONE_TTL_MS=60000 npm run dev`.
 
 ## License
 
-MIT
+**All rights reserved.** You're welcome to read the code, but you may not copy, reuse, modify or deploy it without written
+permission. See [LICENSE](LICENSE).
 
 ---
 
